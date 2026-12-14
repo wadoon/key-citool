@@ -3,8 +3,8 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
-    id("org.jetbrains.dokka") version "2.3.0"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     `java-library`
     id("application")
     id("com.gradleup.shadow") version "9.6.1"
@@ -41,7 +41,7 @@ dependencies {
     val implementation = configurations.named("implementation")
 
     // plugin(platform("org.jetbrains.kotlin:kotlin-bom:2.2.0"))
-    plugin("org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.4.21")
+    plugin("org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.5.0")
     plugin("com.github.ajalt.clikt:clikt:5.2.1")
     plugin("org.jetbrains:annotations:26.1.0")
     plugin("org.slf4j:slf4j-api:2.0.20")
